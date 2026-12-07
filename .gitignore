@@ -1,0 +1,117 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+playwright-report/
+test-results/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+*.pem
+*.key
+secrets/
+.secrets/
+api_keys.*
+credentials.json
+service-account*.json
+
+# Database files
+*.db
+*.db3
+*.sqlite
+*.sqlite3
+*.duckdb
+*.db-wal
+*.db-shm
+*.db-journal
+*.db3-wal
+*.db3-shm
+*.db3-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+# Machine learning datasets
+datasets/
+
+# Trained model artifacts
+models/
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.orig
+*.rej
+temp/
+tmp/
+
+# Python build artifacts
+build/
+*.egg-info/
+# Potentially sensitive research records
+research/phase2_1/false_negative_cases.csv
+research/phase2_1/false_positive_cases.csv
+research/phase2_1/conflicting_duplicate_labels.csv
+research/phase2_2/output/manifests/
+research/phase2_2/output/train_candidate_features.csv
+research/phase2_3/output/production_compatibility_audit.csv
+
+# Local scratch file; review before adding intentionally
+/h origin codex-development
